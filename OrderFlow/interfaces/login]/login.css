@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Jura:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jaro:opsz@6..72&family=Jura:wght@300..700&display=swap');
+
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+
+}
+
+body{
+      display: flex; 
+   justify-content:center;
+   align-items: center;
+    min-height: 100vh;
+    background-color: #041319;;
+ 
+}
+
+.container{
+display: flex;
+    background-color: #020B0F;
+    position: absolute;
+    padding: 80px;
+    border-radius: 40px;
+    
+   
+    
+
+    
+}
+
+#fonte-titulo{
+font-family: "Jaro", sans-serif;
+color: #73C8A9;
+font-size: 60px;
+}
+
+#fonte-sub{
+font-family: "Jura", sans-serif;
+color: white;
+     font-size: 20px;
+}
+
+#texto-center-sub{
+    text-align: center;
+    font-family: "Jura", sans-serif;
+color: white;
+}
+
+#texto-center-titulo{
+    text-align: center;
+ font-family: "Jaro", sans-serif;
+color: #73C8A9;
+font-size: 80px;
+ letter-spacing: 5px; /* espaçamento das letras */
+  font-weight: normal; /* isso vai tirar o negrito */
+}
+
+.input-box{
+   
+    
+      color:#252B2E ; 
+      width: 100%;
+      height: 50px;
+      margin: 13px;
+       border-radius: 20; /* arredonda a borda */
+
+}
+
+.input-box input {
+    width: 100%;
+    height:100% ;
+   background-color: #252B2E;
+   outline: none;
+ border-radius: 10px;
+ padding: 20px 45px 20px 20px;
+}
+
+.login{
+    width: 100%;
+    height: 50px;
+    background-color: white;
+    border: none;
+    border-radius: 30px;
+    cursor:pointer;
+    font-size: 18px;
+    color: #000507;
+    font-weight: 700;
+    font-family: "Jura", sans-serif;
+     border: 8px solid #041319;
+    margin: 13px;
+    
+    
+    
+
+}
+
+.login:hover{
+    background-color: #73C8A9;
+    transition: 0.5s; /* tempo para trocar a cor na achao*/
+    border: 2px solid #252B2E;
+}
+
+

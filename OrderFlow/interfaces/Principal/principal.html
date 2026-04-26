@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br"39t-br>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Jura:wght@300;400;600&family=Jaro&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="principal.css">
+    <script src="principal.js"></script>
+    <title>principal</title>
+</head>
+<body>
+    
+    <!-- SIDEBAR -->
+<div class="sidebar">
+  <div class="logo">OrderFlow</div>
+
+  <div class="menu">
+    <a href="#">Dashboard</a>
+    <a href="#">Pedidos</a>
+    <a href="#">Relatórios</a>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+  <div class="header">
+    <input class="search" placeholder="Buscar pedidos..." />
+    <div class="admin">ADMIN </div>
+    
+    
+  </div>
+
+  
+  <!-- CARDS -->
+  <div class="cards">
+    <div class="card">
+      <h4>Pedidos Hoje</h4>
+      <p id="total">0</p>
+    </div>
+
+    <div class="card">
+      <h4>Em Produção</h4>
+      <p id="producao">0</p>
+    </div>
+
+    <div class="card">
+      <h4>Concluídos</h4>
+      <p id="concluidos">0</p>
+    </div>
+  </div>
+
+  <!-- BOARD -->
+  <div class="board">
+
+    <div class="column" id="recebido">
+      <h3>Recebidos</h3>
+    </div>
+
+    <div class="column" id="producaoCol">
+      <h3>Produção</h3>
+    </div>
+
+    <div class="column" id="concluido">
+      <h3>Concluídos</h3>
+    </div>
+
+  </div>
+
+</div>
+
+
+</body>
+</html>
